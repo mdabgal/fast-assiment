@@ -67,8 +67,17 @@ nav .menu a{
     padding: 8px 12px;
     gap: 6px;
     border: none;
+    display: flex;
+    margin: 0 auto;
+ 
 
 }
+.first-btn img{
+    width: 20px;
+    border-radius: 23px;
+    border: none;
+}
+
 
 
 .first-btn p{
@@ -84,7 +93,7 @@ color: #FFFFFF;
 
 }
 .container{
-    max-width: 1600px;
+    max-width: 1360px;
    
     margin: auto;
 }
@@ -113,10 +122,23 @@ color: #30bb61;
     font-size: 16px ;
     color: #FFFFFF;
     font-weight: 600;
-    font-weight: 189px;
-    
+   cursor: pointer;
+    display: inline;
+    align-items: center;
+    justify-content: center;
 
 }
+
+.second-btn:hover{
+    background-color: #627382;
+
+}
+.btn-3:hover{
+    background-color: #627382;
+cursor: pointer;
+}
+
+
 .btn-3{
     width: 198px;
     height: 52px;
@@ -193,7 +215,7 @@ margin: 30px auto;
     
 }
 .display-flex{
-   margin-top: 140px;
+   margin-top: 120px;
    display: flex;
    gap:80px ;
 align-items: center;
@@ -232,3 +254,89 @@ align-items: center;
     font-weight: bold;
 
 }
+.last-content{
+    text-align: center;
+    background-color: #F7F6F2;
+    margin-top: 120px;
+    padding-top: 100px;
+    height: 384px;
+margin-bottom: 20px;
+border-radius: 12px;
+}
+.last-content h2{
+    font-size: 40px;
+    font-weight: 700;
+    color: #001931 ;
+   
+}
+.last-content p{
+   font-size: 16px;
+   font-weight: 400px;
+   color: #627382; 
+}
+.gap{
+    margin-top: 15px;
+}
+footer{
+   max-width:2600px;
+    background-color: #001931;
+    height: 348px ;
+    margin-top: 100px;
+}
+.footer-container{
+    display: flex;
+    justify-content: space-between;
+ padding-top: 90px;
+ height: 64px;
+
+
+}
+
+.footer-logo{
+    align-items: center;
+}
+.footer-social{
+color: #FFFFFF ;
+}
+
+.small-tag {
+    border-top: 1px solid #e5e7eb34;
+    margin-top: 200px;
+    padding-top: 15px;
+    text-align: center;
+    color: #FFFFFF;
+    height: 24px;
+}
+
+.Arrow-Right {
+    width: 20px;              
+    position: relative;
+      vertical-align: middle; 
+      top:-1px              
+}
+.icon-section{
+   display: flex;
+   gap: 25px;
+   width: 150px;
+   height: 30px;
+border-radius: 10px;
+
+
+}
+.facebook{
+    background-color: #FFFFFF;
+   
+    padding: 5px;
+    border: none;
+border-radius: 15px;
+}
+.x{
+    background-color: #FFFFFF;
+    padding: 5px;
+   border-radius: 15px;
+}
+.linked{
+    background-color: #FFFFFF;
+    padding: 5px;
+    border-radius: 15px;
+   }
